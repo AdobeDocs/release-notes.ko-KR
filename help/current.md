@@ -6,9 +6,9 @@ last-update: December 2026
 last-substantial-update: 2026-13-2026
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
+source-git-commit: 716d7ce73b9cf58e700d361d198ca14abb88fdbe
 workflow-type: tm+mt
-source-wordcount: '42820'
+source-wordcount: '39537'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise] 중앙 릴리스 정보 — 2026년 12월 {#top}
@@ -24,9 +24,11 @@ ht-degree: 10%
 
 ## 이벤트 {#events}
 
-| 애플리케이션 | 이벤트 | 설명 | 날짜 | 등록 |
-| ---------- | ---------- | ---------- | ---------- | ---------- |
-| [!DNL Adobe Experience Platform], [!DNL Real-Time CDP], [!DNL Adobe Journey Optimizer] | _Experience League LIVE_ | 더 빠른 확장과 유연한 발전: Adobe Experience Platform 성장 크레딧을 충족합니다. | 12월 2일 @ 오전 8시 30분(PT) | [등록](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} |
+| 이벤트 | 설명 | 위치 |
+| ---------- | ---------- | ---------- |
+| _예정된 이벤트_ | 참석하고 싶은 다가오는 이벤트를 찾아보세요. | [찾아보기](https://experienceleague.adobe.com/ko/events#sortCriteria=%40el_event_start_time%20ascending&f-el_contenttype=Event%7CUpcoming%20Event){target="_blank"} |
+| _온디맨드 이벤트_ | 놓쳤을 수 있는 이전 이벤트를 봅니다. | [찾아보기](https://experienceleague.adobe.com/ko/events#sortCriteria=date%20descending&f-el_contenttype=Event%7COn%20Demand%20Event){target="_blank"} |
+| _Adobe Summit 2027_ | 3월 23일 - 25일: Adobe Experience Cloud에서 AI 기반 고객 경험 구축에 대한 3일 간의 기조 연설, 실습형 랩 및 브레이크아웃 세션에 마케터, 크리에이티브, 기술자와 참여하십시오. | [등록](https://summit.adobe.com/na/){target="_blank"} |
 
 이벤트를 찾아 등록하려면 [Experience League 이벤트](https://experienceleague.adobe.com/ko/events)를 방문하세요.
 
@@ -118,24 +120,19 @@ ht-degree: 10%
 
 | 애플리케이션 | 업데이트 | 설명 | 업데이트된 기능 |
 | ------- | ------- | ------- | ------- |
+| [!DNL Coworker] | **통합** | [첫 번째 Coworker 통합을 사용하도록 설정](https://experienceleague.adobe.com/ko/docs/coworker/content/customizations/integrations/enable-your-first-integration){target="_blank"} — 커넥터를 단계적으로 활성화하고 잠금을 해제하는 새로운 질문과 작업을 확인하는 방법에 대해 알아봅니다. | 2026년 11월 19일 |
+| [!DNL Coworker] | **프로젝트** | [동료 프로젝트 개요](https://experienceleague.adobe.com/ko/docs/coworker/content/projects/overview){target="_blank"} — [!DNL Coworker]의 프로젝트 개요를 확인하세요. | 2026년 11월 17일 |
+| [!DNL Experience Manager] | **자산 소싱** | [Adobe 에셋 소싱 포털 설정](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/brand-visibility/set-up-asset-sourcing-portal){target="_blank"} — [!DNL Coworker]을(를) 사용하여 에셋 소싱 포털을 구성하고, 사용자 지정 [!DNL Experience Manager] 메타데이터 필드를 매핑하고, 범위 포털 액세스 권한을 가진 외부 공급자를 온보딩하고, 자동 메타데이터 동기화를 통해 공급업체 에셋을 [!DNL AEM Assets]에 수집하는 방법에 대해 알아봅니다. | 2026년 11월 17일 |
+| [!DNL Coworker] | **AI 플랫폼** | [AI 플랫폼의 동료](https://experienceleague.adobe.com/ko/docs/cx-enterprise-agentic-tools/using/tools/mcp-servers#connect-to-your-ai-platform){target="_blank"} - AI 플랫폼에서 [!DNL Coworker]을(를) 사용하는 방법과 AI 플랫폼을 [!DNL Coworker]에 연결하는 방법에 대해 알아봅니다. | 2026년 11월 16일 |
+| [!DNL Coworker] | **대상자** | [Coworker를 사용하여 아이디어부터 활성화 준비 대상까지](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker){target="_blank"} — 일반 언어 요청을 타깃팅된 마케팅 대상자로 전환하고 명확한 질문에 답변하여 세분화하는 방법을 알아보고 [!DNL Coworker]에서 대상 간 활성화를 위해 플랫폼에서 직접 생성하도록 합니다. | 2026년 11월 12일 |
+| [!DNL Coworker] | **관리** | [Audit Coworker 이벤트](https://experienceleague.adobe.com/ko/docs/coworker/content/administration/audit){target="_blank"} — 관리자가 Audit를 사용하여 [!DNL Coworker]이(가) 조직에서 수행하는 작업을 검토하고, 예기치 않은 동작을 추적하고, Adobe 지원 팀과 정확한 도구 실행을 공유하는 방법을 알아봅니다. | 2026년 11월 10일 |
+| [!DNL Coworker] | **관리** | [동료 사용자 관리](https://experienceleague.adobe.com/ko/docs/coworker/content/administration/access-control){target="_blank"} - [!DNL Coworker] 사용자를 관리하고 액세스를 제어하는 방법에 대해 알아봅니다. | 2026년 11월 9일 |
 | [!DNL Coworker] | **여정** | [동료와 고객 여정 오케스트레이션 가속화](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/journeys/accelerate-personalized-customer-engagement){target="_blank"} — [!DNL Coworker]이(가) 방문자 대상을 식별하고, [!DNL Journey Optimizer]에서 여정을 만들고, 프로모션 메시지를 준비하여 마케팅 목표를 개인화된 참여 여정으로 전환하는 방법을 참조하십시오. | 2026년 11월 5일 |
 | [!DNL Coworker] | **대상자** | [대상 크기가 급증하거나 감소한 이유는 무엇입니까?](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/audiences/why-your-audience-size-changed){target="_blank"} — [!DNL Coworker]에서 일반 언어 프롬프트를 사용하여 예기치 않은 대상 크기 변경을 조사하는 방법에 대해 알아보고, 인과관계 분석을 사용하여 이를 운영 데이터와 연결하고 구성 변경을 배제합니다. | 2026년 11월 5일 |
 | [!DNL Coworker] | **여정** | [Coworker를 사용하여 여정 버전 비교](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/journeys/journey-version-comparison){target="_blank"} - [!DNL Journey Optimizer] 여정의 버전을 시각적 비교 및 활동, 분기 및 여정 속성에 대한 변경 사항에 대한 자세한 요약과 비교하는 방법에 대해 알아봅니다. | 2026년 11월 4일 |
 | [!DNL Coworker] | **AI 플랫폼** | [[!DNL Adobe CX Enterprise Coworker] AI 플랫폼의 경우](https://experienceleague.adobe.com/ko/docs/coworker/content/ai-platforms){target="_blank"} — 사전 요구 사항, 설정 단계, 샘플 프롬프트 및 알려진 제한 사항을 포함하여 Microsoft 365 Copilot, ChatGPT, Claude 및 기타 AI 플랫폼 내에서 [!DNL Coworker]을(를) 사용하는 방법에 대해 알아봅니다. | 2026년 11월 4일 |
 | [!DNL Coworker] | **여정** | [Coworker를 사용하여 여정 시뮬레이션](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/journeys/simulate-journey-using-coworker){target="_blank"} — [!DNL Journey Optimizer] 여정을 시뮬레이션하여 경로를 테스트하고 증명 메시지를 받으며 게시하기 전에 경로 적용 범위를 검토하는 방법을 알아봅니다. | 2026년 11월 3일 |
 | [!DNL Coworker] | **워크플로** | [동료 채팅 워크플로](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflows){target="_blank"} — 이제 [!DNL Experience Manager] 워크플로를 검사하고 Dispatcher 통찰력을 살펴보기 위한 기술과 인벤토리 배포, 인벤토리 상태, 계보 및 중복 검색을 위한 새로운 대상 기술을 나열합니다. | 2026년 11월 2일 |
-| [!DNL Coworker] | **시작** | [동료 채팅 시작](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"} — 계정 메뉴, 탐색 레일, **아티팩트**, **경험 컨텍스트**, 조직 및 샌드박스를 선택하는 방법 등 현재 인터페이스에 맞게 다시 작성되었습니다. | 2026년 10월 26일 |
-| [!DNL Coworker] | **여정** | [이미지에서 여정 만들기](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/journeys/create-journey-from-image){target="_blank"} — [!DNL Coworker]이(가) 마케팅 팀의 슬라이드와 같은 순서도 이미지를 [!DNL Journey Optimizer]에서 편집 준비 여정으로 변환하는 방법을 참조하십시오. | 2026년 10월 23일 |
-| [!DNL Experience Manager] | **랜딩 페이지** | [Coworker를 사용하여 AEM 랜딩 페이지를 만들고 세분화하기](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/brand-visibility/create-and-refine-aem-landing-page){target="_blank"} - 기존 [!DNL Experience Manager] 페이지를 템플릿으로 사용하고, 캠페인 콘텐츠와 SEO 메타데이터를 적용하고, 범용 편집기에서 이미지와 복사본을 세분화하여 캠페인 개요를 초안 랜딩 페이지로 변환하는 방법에 대해 알아봅니다. | 2026년 10월 23일 |
-| [!DNL Coworker] | **경고** | [Experience Platform 및 Coworker를 사용하는 고객 알림](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/alerts/customer-alerts){target="_blank"} - Coworker가 [!DNL Experience Platform] 관리자에게 알림 심각도, 상태, 최상위 알림 유형 및 중요한 알림의 영향을 가장 많이 받는 개체에 대한 대화 요약 및 구독 관리 방법을 제공하는 방법에 대해 알아봅니다. | 2026년 10월 16일 |
-| [!DNL Coworker] | **데이터 인사이트** | [Coworker, AEM 및 CJA을 통해 데이터 인사이트 가속화](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/data-insights/accelerate-data-insights){target="_blank"} — [!DNL Coworker]이(가) [!DNL Experience Manager], [!DNL Experience Platform], Web SDK 및 [!DNL Customer Journey Analytics]을(를) 연결하여 구현을 계획하고 수행하는 방법을 참조하십시오. 이를 통해 웹 사이트 참여 데이터를 분석할 준비가 되었습니다. | 2026년 10월 14일 |
-| [!DNL Coworker] | **Experience League LIVE** | [Coworker 잠금 해제](https://www.youtube.com/live/hrNuDVQFtLA){target="_blank"}: Coworker의 Audience &amp; 여정 B2C 기능 | 2026년 10월 8일 |
-| [!DNL Coworker] | **캠페인** | [Coworker와 함께 디지털 캠페인 시작 계획](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/workflow-and-planning/plan-digital-campaign-launch){target="_blank"} - 한 채팅에서 대상, 여정, 콘텐츠 및 랜딩 페이지를 빌드하여 B2C 마케팅 캠페인을 계획하고 시작하는 방법에 대해 알아봅니다. | 2026년 10월 8일 |
-| [!DNL Adobe Target] | **최적화** | [Coworker, AEM 및 Target을 사용하여 실험 가속화](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/optimization/accelerate-experimentation){target="_blank"} — WKND Magazine 페이지에서 실험을 만드는 제품 간 워크플로우를 참조하여 Coworker가 그 작업에 필요한 Adobe 기능을 조정할 수 있도록 합니다. | 2026년 10월 8일 |
-| [!DNL Coworker] | **스킬** | [데이터 유효성 검사 스킬을 사용하여 데이터 세트 품질 유효성 검사](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/data-insights/validate-dataset-quality-for-cja){target="_blank"} - 대시보드와 여정을 작성하기 전에 데이터 유효성 검사 스킬이 Customer Journey Analytics 데이터 세트에서 스키마, ID 및 필드 품질 문제를 검사하는 방법에 대해 알아봅니다. | 2026년 10월 8일 |
-| [!DNL Coworker] | **스킬** | [스킬 관리 및 반복](https://experienceleague.adobe.com/ko/docs/coworker/content/customizations/skills/manage-and-iterate-on-skills){target="_blank"} - 시간에 따라 스킬을 편집하고, 기준 비교로 평가하고, 삭제하는 방법에 대해 알아봅니다. | 2026년 10월 8일 |
-| [!DNL Coworker] | **통합** | [Coworker의 통합 이해](https://experienceleague.adobe.com/ko/docs/coworker/content/customizations/integrations/understanding-integrations-in-coworker){target="_blank"} - Coworker의 통합, 이를 사용하는 이유, 인터페이스 사용 방법 등을 살펴봅니다. | 2026년 10월 8일 |
-| [!DNL Coworker] | **플러그인** | [조직에 대한 플러그인 관리](https://experienceleague.adobe.com/ko/docs/coworker/content/customizations/plugins/manage-plugins-for-your-org){target="_blank"} — 관리자가 승인된 플러그인과 함께 동료 채팅을 확장하고 기술 및 연결된 도구에 대한 액세스를 제어하는 방법에 대해 알아봅니다. | 2026년 10월 8일 |
 
 [맨 위로](#top)
 
@@ -156,11 +153,7 @@ ht-degree: 10%
 | 게시일 | 애플리케이션 | 이름 | 유형 | 설명 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
 | 2026년 12월 | [!DNL Experience Platform], [!DNL Real-Time CDP], [!DNL Journey Optimizer] | [[!DNL Experience League LIVE]: 더 빠르게 확장하고 Adobe Experience Platform Growth Credits를 통해 유연하게 진화하십시오](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} | 이벤트 | 필요에 따라 [!DNL Real-Time CDP] 또는 [!DNL Journey Optimizer] 투자에 용량을 추가하는 유연한 방법인 [!DNL Experience Platform] 성장 크레딧에 대해 알아봅니다. 12월 2일 오전 8시 30분에 생방송으로 |
-| 2026년 10월 | [!DNL Experience Platform] | [AI Assistant 보안 개요](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/ai-assistant/security-overview){target="_blank"} | 비디오 | Adobe의 AI Assistant 보안 팩트시트를 기반으로 Adobe Experience Platform의 AI Assistant 뒤의 보안 기능에 대한 개요를 살펴보십시오. |
-| 2026년 10월 | [!DNL Real-Time CDP] | [증가 크레딧 초과 모니터링 및 해결](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/license-usage/growth-credits/monitor-and-address-growth-credit-overage){target="_blank"} | 튜토리얼 | Adobe Experience Platform에서 증가 크레딧 사용을 모니터링하고 계정에 영향을 미치기 전에 초과 사용을 해결하는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL Real-Time CDP] | [스트리밍 용량 예약](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/license-usage/growth-credits/schedule-streaming-capacity){target="_blank"} | 비디오 | 주요 비즈니스 이벤트 전에 추가 스트리밍 용량을 예약하여 Experience Platform이 트래픽 급증 시 실시간 서비스를 원활하게 실행하도록 하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL Real-Time CDP] | [성장 크레딧](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/license-usage/growth-credits/what-are-growth-credits){target="_blank"} | 비디오 | 성장 크레딧이 무엇이며 Adobe Experience Platform 고객이 약정된 한도를 초과하여 사용량을 관리하는 데 어떻게 도움이 되는지 알아봅니다. |
-| 2026년 10월 | [!DNL Real-Time CDP] | [일괄 처리 대상 용량 관리](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/license-usage/growth-credits/manage-batch-audience-capacity){target="_blank"} | 비디오 | 성장 크레딧을 사용하여 일괄 대상자 평가 역량을 추가하여 Experience Platform이 마케팅 팀의 요구를 충족하도록 하는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [!DNL Experience Platform] | [대상자 작성](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/audiences/audience-builder/create-audiences){target="_blank"} | 비디오 | 현재 대상 인터페이스에 대해 업데이트된 [!DNL Experience Platform]에서 대상을 정의하고 일괄 처리 및 스트리밍 평가를 사용하는 방법을 알아봅니다. |
 
 <!-- 
 #### New [!DNL Experience Platform] support knowledge base articles{#kb-aep}
@@ -182,7 +175,9 @@ Real-Time CDP에 대한 최신 비디오 튜토리얼과 지원 문서를 확인
 
 | 게시일 | 이름 | 유형 | 설명 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026년 8월 | [대상자와 대상자 활성화 위치 이해](https://experienceleague.adobe.com/ko/docs/cx-enterprise-agentic-tools/using/in-action/query-audiences){target="_blank"} | 문서 | CX [!DNL Coworker] 게이트웨이를 통해 Real-Time CDP에 연결된 AI 클라이언트를 사용하여 여러 플랫폼 화면을 탐색하지 않고 대상 상태를 평가하고 활성화 차이를 발견하며 세그먼트에 대한 전략적 권장 사항을 얻는 방법에 대해 알아봅니다. |
+| 2026년 12월 | [계정 대상자 가져오기](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/audiences/audience-builder/import-account-audiences){target="_blank"} | 비디오 | 외부 계정 목록을 [!DNL Real-Time CDP B2B Edition]에 계정 대상으로 가져와서 대상에 활성화하고 다른 대상에서 해당 계정을 제외하는 방법에 대해 알아봅니다. |
+| 2026년 12월 | [ZoomInfo 대상 구성](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/destinations/configure-the-zoominfo-destination){target="_blank"} | 비디오 | 연결, 필드 매핑, 계정 일치 확인 등 [!DNL Experience Platform]에서 ZoomInfo 대상을 설정하고 ZoomInfo에 계정 대상을 보내는 방법을 알아봅니다. |
+| 2026년 11월 | [Adobe clean sketch 기술이 개인 정보 보호 우선 데이터 공동 작업을 잠금 해제하는 방법](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/collaboration/rtcdp-collaboration-clean-sketches-overview){target="_blank"} | 비디오 | Adobe 클린 스케치 기술이 왜 만들어졌는지, 사용 사례, 작동 방식 및 주요 개인 정보 보호 차별화 요소에 대해 알아봅니다. |
 
 **추가 도움말**
 
@@ -212,17 +207,21 @@ New articles and updates to existing articles for [!DNL Analytics].
 
 새로운 기능 및 수정 사항에 대해서는 [[!DNL Customer Journey Analytics] 릴리스 정보](https://experienceleague.adobe.com/ko/docs/analytics-platform/using/releases/latest?lang=en#releases){target="_blank"}를 참조하세요.
 
-#### 새로운 [!DNL Customer Journey Analytics] 튜토리얼
+Customer Journey Analytics용 [비디오 튜토리얼](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/overview)을 찾아보세요.
 
-새로운 [!DNL Customer Journey Analytics] 튜토리얼이 게시되었습니다.
+<!-- 
+#### New [!DNL Customer Journey Analytics] tutorials
 
-| 게시일 | 이름 | 유형 | 설명 |
+New tutorials published for [!DNL Customer Journey Analytics].
+
+| Published | Name | Type | Description |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026년 9월 | [Analysis Workspace 프로젝트에서 차원으로 세그먼트 사용](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/components/filters/use-filters-as-dimensions){target="_blank"} | 비디오 | Analysis Workspace 프로젝트에서 차원으로 사용될 때 세그먼트를 비교하고 시각화하는 방법에 대해 알아봅니다. |
-| 2026년 9월 | [빠른 세그먼트 만들기](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/components/filters/create-a-quick-filter){target="_blank"} | 비디오 | 프로젝트에서 바로 빠른 세그먼트를 만들어 간단한 기준에 따라 구성 요소 데이터를 세그먼트화하는 방법에 대해 알아보고 결과를 즉시 확인할 수 있습니다. |
-| 2026년 9월 | [세그먼트 개요](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/components/filters/introduction-to-filters-in-cja){target="_blank"} | 비디오 | Customer Journey Analytics에서 세그먼트 빌더의 주요 구성 요소에 대해 알아봅니다. |
-| 2026년 9월 | [자유 형식 테이블에서 행 및 열 설정 탐색](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/freeform-tables/cja-explore-row-and-column-settings-in-freeform-tables){target="_blank"} | 비디오 | Analysis Workspace의 자유 형식 테이블의 설정 및 해당 테이블로 들어오는 데이터에 어떻게 영향을 주는지에 대해 알아봅니다. |
-| 2026년 9월 | [Analysis Workspace에서 날짜 범위 및 비교 사용](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/calendar-and-date-ranges/cja-use-date-ranges-and-comparisons){target="_blank"} | 비디오 | 프로젝트에서 날짜 범위 비교를 사용하여 성과를 분석하는 방법을 알아봅니다. |
+| September 2026 | [Use segments as dimensions in Analysis Workspace projects](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/components/filters/use-filters-as-dimensions){target="_blank"} | Video | Learn how to compare and visualize segments when used as dimensions in Analysis Workspace projects. |
+| September 2026 | [Create a quick segment](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/components/filters/create-a-quick-filter){target="_blank"} | Video | Learn how to create quick segments directly in your projects to segment component data on simple criteria and see results immediately. |
+| September 2026 | [Segments overview](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/components/filters/introduction-to-filters-in-cja){target="_blank"} | Video | Learn about the key components of Segment Builder in Customer Journey Analytics. |
+| September 2026 | [Explore row and column settings in freeform tables](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/freeform-tables/cja-explore-row-and-column-settings-in-freeform-tables){target="_blank"} | Video | Learn about the settings in freeform tables in Analysis Workspace and how they affect the data coming into those tables. |
+| September 2026 | [Use date ranges and comparisons in Analysis Workspace](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/calendar-and-date-ranges/cja-use-date-ranges-and-comparisons){target="_blank"} | Video | Learn how to use date range comparisons in your project to analyze performance. | 
+-->
 
 <!--
 #### New [!DNL Customer Journey Analytics] support knowledge base{#kb-cja}
@@ -254,24 +253,15 @@ Experience Manager as a Cloud Service에 대한 최신 비디오 자습서 및 �
 
 | 게시일 | 애플리케이션 | 이름 | 형식 | 설명 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
+| 2026년 12월 | [!DNL AEM Forms] | [주소 제안 및 맵으로 텍스트 입력 핵심 구성 요소 개선](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/forms/address-auto-complete/introduction){target="_blank"} | 코드 샘플 | 사용자가 주소를 선택하고 위치를 시각적으로 확인할 수 있도록 실시간 주소 제안 및 대화형 맵으로 AEM Forms 텍스트 입력 핵심 구성 요소를 향상시키는 방법을 알아봅니다. |
+| 2026년 11월 | [!DNL AEM Sites] | [AEM Edge 기능 개요](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/edge-functions/overview#what-are-aem-edge-functions){target="_blank"} | 비디오 | AEM Edge 기능의 가치를 알아보고, 기능 데모를 확인하고, 시작할 튜토리얼을 찾으십시오. |
+| 2026년 11월 | [!DNL AEM Sites] | [CDN 수준 OIDC 인증으로 페이지 액세스 제한](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/sites/edge-delivery-services/authentication/cdn-oidc-authentication){target="_blank"} | 튜토리얼 | CDN 수준 OIDC(OpenID Connect) 인증을 사용하여 Edge Delivery Services 사이트의 섹션에 대한 액세스를 제한하는 방법을 알아봅니다. Google을 ID 공급자의 예로 사용하십시오. |
+| 2026년 11월 | [!DNL AEM Forms] | [사용자 지정 AEM 구성 요소를 사용하여 생성된 PDF 표시](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/forms/embed-pdf-component/introduction){target="_blank"} | 코드 샘플 | AEM Forms 문서 생성 서비스를 호출하고 Adobe PDF Embed API로 결과 PDF를 표시하는 재사용 가능한 AEM Embed PDF 구성 요소를 만드는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [!DNL AEM Assets] | [브랜드 인식 메타데이터를 작동하게 만들기](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/metadata/brand-aware-metadata#apply-brand-aware-metadata-to-assets){target="_blank"} | 비디오 | 브랜드 인식 메타데이터에 대해 더 나은 프롬프트를 작성하는 방법과 에셋에 적용하고 사용하는 방법을 알아봅니다. |
+| 2026년 11월 | [!DNL AEM Forms] | [Node.js 애플리케이션에서 Headless 적응형 양식 사용](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/forms/aem-headless-forms/introduction){target="_blank"} | 코드 샘플 | Node.js 애플리케이션에서 Headless 방식으로 적응형 양식을 사용하는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [!DNL AEM Assets] | [Assets 보기에서 일괄 가져오기](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/authoring/bulk-import){target="_blank"} | 비디오 | AEM Assets Assets 보기에서 에셋을 일괄 가져오는 방법을 알아봅니다. |
 | 2026년 11월 | [!DNL AEM Assets] | [처리 프로필](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/authoring/processing-profiles){target="_blank"} | 비디오 | AEM Assets의 처리 프로필에 대해 알아봅니다. |
 | 2026년 11월 | [!DNL AEM Assets] | [브랜드 인식 메타데이터 설정 및 구성](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/metadata/brand-aware-metadata#set-up-and-configure-brand-aware-metadata){target="_blank"} | 비디오 | AEM Assets에서 브랜드 인식 메타데이터를 설정하고 구성하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Sites] | [Adobe LLM 앱 개요](https://experienceleague.adobe.com/ko/docs/llm-apps/using/overview){target="_blank"} | 비디오 | Adobe LLM 앱이 무엇이며 브랜드에 어떤 도움이 될 수 있는지 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Forms] | [상태별로 양식 제출을 표시할 일반 맵 구성 요소를 만듭니다](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/forms/generic-map-component/introduction){target="_blank"} | 코드 샘플 | AEM Sites에서 상태별 양식 제출을 표시하는 일반 대화형 USA 맵 구성 요소를 빌드하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Sites], [!DNL AEM Assets], [!DNL AEM Forms] | [OpenTelemetry를 통한 가시성 개요](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem){target="_blank"} | 문서 | AEM as a Cloud Service에서 OpenTelemetry를 통한 가시성이 무엇인지, 왜, 언제, 어떻게 사용하는지 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Sites], [!DNL AEM Assets], [!DNL AEM Forms] | [AEM 응용 프로그램에 대한 통찰력에 대한 OpenTelemetry 구성](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/configure-opentelemetry){target="_blank"} | 튜토리얼 | YAML 구성 파일, Cloud Manager 암호, 구성 파이프라인 및 확인을 포함하여 AEM as a Cloud Service에서 OpenTelemetry를 설정하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [권한 관리](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/governance/permissions-management){target="_blank"} | 비디오 | AEM Assets Assets 보기에서 권한 및 액세스를 관리하는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [AEM Assets 액세스 관리](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/governance/grant-access){target="_blank"} | 비디오 | AEM Assets에 대한 액세스 권한을 부여하고 관리하는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [Assets 보기의 스마트 태그 및 분류 관리](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/metadata/tagging-and-taxonomy){target="_blank"} | 비디오 | 스마트 태그, 원치 않는 스마트 태그를 차단하는 방법, AEM Assets Assets 보기에서 태그 지정 분류법을 관리하고 사용하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [브랜드 인식 메타데이터](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/metadata/brand-aware-metadata){target="_blank"} | 비디오 | AEM Assets 프롬프트 편집기에서 AI가 생성한 브랜드 인식 메타데이터를 통해 자동으로 자산을 향상시키는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Sites], [!DNL AEM Forms] | [Coworker를 사용하여 적응형 양식으로 AEM Sites 연락처 페이지를 만드는 중](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/forms/aem-forms-coworker/using-coworker-with-aem-forms){target="_blank"} | 문서 | Coworker를 사용하여 도시 및 주를 자동으로 채우는 우편번호 조회, Azure 스토리지에 데이터를 저장하는 제출 플로우를 포함하여 임베드된 적응형 양식으로 AEM Sites 연락처 페이지를 구축하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Sites] | [CX Enterprise Coworker으로 AEM Sites 페이지 작성](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/brand-visibility/author-web-pages){target="_blank"} | 비디오 | CX Enterprise Coworker을 통해 시각적 컨텐츠 조각을 사용하여 홈페이지 홍보 만들기를 포함하여 AEM Sites 페이지에 새로운 경험을 작성하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [동료와 함께 AEM Assets에서 브랜드 온보딩](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/brand-visibility/onboard-aem-assets){target="_blank"} | 비디오 | Coworker를 사용하여 AEM Assets에서 DAM을 설정하고 구성하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [Assets 보기의 메타데이터 양식](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/metadata/metadata-schemas-and-forms){target="_blank"} | 비디오 | AEM Assets Assets 보기에서 메타데이터 양식을 구성하고 사용하는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [자산 보기 사용](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/overview#browse-search-and-download-assets-in-the-assets-view){target="_blank"} | 비디오 | AEM Assets Assets 보기에서 에셋 검색, 검색 및 다운로드에 대한 기본 사항을 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Forms] | [Microsoft Entra를 사용하여 AEM Forms 포털 보안](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/cloud-service/forms/aem-with-entra-id/secure-forms-portal-wth-entra){target="_blank"} | 튜토리얼 | Microsoft Entra ID를 사용하여 AEM Forms 포털을 보호하는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [AEM Assets Assets 보기의 Dynamic Media](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/asset-distribution/dynamic-media){target="_blank"} | 비디오 | AEM Assets Assets 보기에서 Dynamic Media 렌디션을 보는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL AEM Assets] | [Assets 보고서 및 인사이트 보기](https://experienceleague.adobe.com/ko/docs/experience-manager-learn/assets/governance/insights){target="_blank"} | 비디오 | AEM Assets Assets 보기에서 인사이트 및 보고서를 사용하여 자산 사용을 이해하는 방법에 대해 알아봅니다. |
 
 #### 새 [!DNL Experience Manager] 지원 기술 자료{#kb-aem}
 
@@ -829,15 +819,7 @@ Experience League의 새로운 [!DNL Adobe Commerce] 튜토리얼입니다.
 
 | 게시일 | 이름 | 유형 | 설명 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026년 10월 | [둘러보기: 저장소 구성 및 시스템 메뉴를 탐색합니다](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/admin/store-configuration-and-system-menu){target="_blank"} | 비디오 | 제품 그리드, 필터링, 저장된 보기 및 스토어 전체 설정을 다루는 Adobe Commerce의 스토어 구성 및 시스템 메뉴를 둘러보십시오. |
-| 2026년 10월 | [데모: 고객 관리](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/customers/customer-groups){target="_blank"} | 비디오 | Adobe Commerce의 고객 그룹을 통해 가격 책정, 세금 규칙, 범주 가시성 및 개인 판매를 특정 유형의 고객에게 맞춤화하는 방법을 살펴보십시오. |
-| 2026년 9월 | [Adobe Commerce 개발자 에이전트 개요](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-overview-technical-video){target="_blank"} | 비디오 | Adobe Commerce 개발자 에이전트가 일반 영어 요청을 수동 코딩 없이 아이디어부터 라이브 테스트까지 배포되고 테스트된 상점 기능으로 변환하는 방법에 대해 알아보십시오. |
-| 2026년 9월 | [Adobe Commerce 개발자 에이전트 블루프린트 및 개발 단계](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-blueprint-and-develop-stages-technical-video){target="_blank"} | 비디오 | 개발자 에이전트가 영어(일반) 장바구니 제한 규칙을 승인된 블루프린트로 변환한 다음 작동하는 웹후크 코드를 생성하고 자체 검증하는 방법을 확인하십시오. |
-| 2026년 9월 | [Adobe Commerce 개발자 에이전트 연결 통합](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-connect-integrations-technical-video){target="_blank"} | 비디오 | 기능을 켜기 전에 Developer Agent의 생성 코드를 App Builder, Adobe Commerce 인스턴스 및 GitHub에 연결하는 방법을 알아봅니다. |
-| 2026년 9월 | [Adobe Commerce 개발자 에이전트 구성 및 테스트](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-configure-and-test-technical-video){target="_blank"} | 비디오 | 장바구니 제한 규칙의 비즈니스 설정을 구성하고 코드 변경 또는 재배포 없이 상점 첫 화면에서 실시간으로 테스트하는 방법에 대해 알아봅니다. |
-| 2026년 9월 | [Adobe Commerce 개발자 에이전트 배포, 연결 및 설치](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-deploy-associate-and-install-technical-video){target="_blank"} | 비디오 | 개발자 에이전트의 앱을 배포한 다음 Adobe Commerce 관리자에 연결하여 설치하여 새 웹후크 기능을 활성화하는 방법에 대해 알아봅니다. |
-| 2026년 9월 | [Adobe Commerce 개발자 에이전트가 기존 코드를 마이그레이션합니다](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-migrate-existing-code-technical-video){target="_blank"} | 비디오 | 마이그레이션 평가 도구 를 사용하여 기존 모듈을 검사한 다음 개발자 에이전트가 이를 테스트된 App Builder 확장으로 다시 빌드하도록 하는 방법에 대해 알아봅니다. |
-| 2026년 9월 | [Adobe Commerce 개발자 에이전트 결론](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-conclusion-technical-video){target="_blank"} | 비디오 | Commerce 개발자 에이전트 워크플로우에 대한 요약입니다. 요구 사항 또는 이전 확장을 핸드 코딩 없이 작동하는 테스트된 스토어 기능으로 가져갑니다. |
+| 2026년 11월 | [Adobe Commerce과 함께 GraphQL을 사용하는 방법 알아보기](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/apis-and-integration/graphql-rest/intro-graphql){target="_blank"} | 튜토리얼 | 저장소에 연결하고 인증되지 않은 간단한 호출에서 고객 인증을 사용하여 고객 정보를 검색하는 방법에 이르기까지 Adobe Commerce과 함께 GraphQL을 사용하는 방법을 알아봅니다. |
 
 #### 새 [!DNL Commerce] 지원 기술 자료{#kb-commerce}
 
@@ -856,10 +838,6 @@ Adobe Commerce에 대한 신규 문서 및 기존 문서 업데이트
 #### 새로운 [!DNL Target] 튜토리얼
 
 최신 콘텐츠를 보려면 [!DNL Adobe Target] [튜토리얼](https://experienceleague.adobe.com/ko/docs/target-learn/tutorials/overview)을 방문하십시오.
-
-| 게시일 | 이름 | 유형 | 설명 |
-| ----------- | ---------- | ---------- | ---------- |
-| 2026년 10월 | [프로필 특성 기반 권장 사항](https://experienceleague.adobe.com/ko/docs/target-learn/tutorials/recommendations/most-viewed-by-profile-attribute){target="_blank"} | 비디오 | Adobe Target의 프로필에서 가장 많이 본 항목 속성 기능을 사용하여 한 가지 크기로 모든 인기도 목록을 제공하는 대신, 현지화된 세그먼트별 권장 사항을 제공하는 방법에 대해 알아봅니다. |
 
 ### [!DNL Adobe Campaign]개의 비디오 및 지원 문서 {#tutorials-campaign}
 
@@ -896,13 +874,14 @@ Experience League에서 최신 튜토리얼 및 지원 문서를 확인하십시
 
 | 게시일 | 애플리케이션 | 이름 | 유형 | 설명 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| 2026년 10월 | [!DNL Journey Optimizer] | [채널 최적화를 사용하여 고객이 참여하는 곳에 도달할 수 있습니다](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/journeys/use-channel-optimization){target="_blank"} | 비디오 | 액션 그룹을 사용하여 이메일, 푸시 및 SMS를 결합한 다음, 수동으로 지정한 우선순위, 고객 선호도 또는 AI 참여도 점수에 따라 채널 선택을 최적화하는 방법을 알아보세요. |
-| 2026년 10월 | [!DNL Journey Optimizer] | [자연어를 사용하여 여정 조건 만들기](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/journeys/create-journey-conditions-using-natural-language){target="_blank"} | 비디오 | [!DNL Journey Optimizer] AI가 표현식 언어를 작성하지 않고 일반 영어 프롬프트를 여정 조건으로 변환하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [!DNL Journey Optimizer] | [충성도 문제를 위한 구성 옵션을 살펴보세요](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/loyalty/set-up-loyality/explore-the-configuration-options-for-loyalty-challenges){target="_blank"} | 비디오 | 전역 설정, 보고, 보상, 이벤트 매핑, 제품 인벤토리 및 제외를 포함하여 로열티 문제를 지원하는 구성 옵션을 살펴보십시오. |
-| 2026년 10월 | [!DNL Journey Optimizer] | [Android에 대한 실시간 업데이트 설정](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/channels/live-activities/android-live-updates){target="_blank"} | 비디오 | Journey Optimizer에서 Android 라이브 업데이트 채널을 구성하여 캠페인 및 API를 통해 지속되는 실시간 고객 경험을 제공하는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL Journey Optimizer] | [충성도 데이터 수집 설정: 충성도 데이터 연결 및 매핑](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/connect-and-map-loyalty-data){target="_blank"} | 비디오 | HTTP API 연결 및 데이터 흐름을 만든 다음 들어오는 충성도 프로필 및 이벤트 필드를 Journey Optimizer Loyalty의 데이터 세트에 매핑하는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL Journey Optimizer] | [충성도 데이터 수집 설정: 충성도 데이터를 확인하고 성능 보고를 구성합니다](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/verify-loyalty-data-and-configure-performance-reporting){target="_blank"} | 비디오 | Experience Platform에서 충성도 프로필 및 이벤트 데이터를 확인한 다음, 데이터 세트를 선택하고 충성도 성능 설정에서 KPI의 우선 순위를 정하는 방법을 알아봅니다. |
-| 2026년 10월 | [!DNL Journey Optimizer] | [충성도 데이터 수집 설정: 충성도 데이터 구조 준비](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/prepare-loyalty-data-structures){target="_blank"} | 비디오 | Experience Platform에서 충성도 멤버 및 이벤트 데이터를 받는 데 필요한 XDM 스키마 및 프로필 사용 데이터 세트를 설정하는 방법에 대해 알아봅니다. |
+| 2026년 12월 | [!DNL Journey Optimizer] | [마케터를 위한 Adobe Journey Optimizer Loyalty 시작](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | 교육 과정 | 보고서 및 충성도 인사이트를 통해 AI 맞춤형 충성도 문제를 구성 및 실행하고, 콘텐츠와 여정을 구축하고, 과제 성과를 측정하는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [!DNL Journey Optimizer] | [콘텐츠 생성을 위한 AI 도우미 개요](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} | 비디오 | 콘텐츠 생성을 위한 AI Assistant가 텍스트 및 이미지 모두에 대한 콘텐츠 변형을 주도적으로 제안하여 마케터를 지원하는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [!DNL Journey Optimizer] | [여정 작성 소개](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} | 비디오 | 여정 캔버스에서 여정을 작성하는 기본적인 방법을 알아봅니다. 현재 인터페이스에 대해 업데이트되었습니다. |
+| 2026년 11월 | [!DNL Journey Optimizer] | [역할 및 사용자 인터페이스](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/roles-and-the-user-interface-feature-video){target="_blank"} | 비디오 | [!DNL Journey Optimizer]을(를) 탐색하고, 네 가지 주요 사용자 역할을 이해하고, 조직, 샌드박스 및 사용 권한이 작업 영역을 형성하는 방법을 포함하여 역할과 관련된 도구 및 설정을 찾는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [!DNL Journey Optimizer] | [여정 게시 및 여정 상태 이해](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/journeys/publish-a-journey){target="_blank"} | 비디오 | 여정의 다양한 상태와 게시의 영향에 대해 알아봅니다. 현재 인터페이스에 대해 업데이트되었습니다. |
+| 2026년 11월 | [!DNL Journey Optimizer] | [사용 사례: 대상 선별](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/journeys/use-cases/use-case-audience-qualification){target="_blank"} | 비디오 | 대상 자격 여정의 사용 사례, 대상 자격을 사용하여 여정을 작성하는 방법, 적용할 모범 사례에 대해 알아봅니다. 스트리밍 대상을 추천하도록 업데이트되었습니다. |
+| 2026년 11월 | [!DNL Journey Optimizer] | [사용 사례: 비즈니스 이벤트](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/journeys/use-cases/use-case-business-event){target="_blank"} | 비디오 | 비즈니스 이벤트를 사용하여 사용자와 관련이 없는 이벤트에서 여정을 트리거하는 방법과 개인화된 메시징에 이벤트 데이터를 사용하는 방법에 대해 알아봅니다. 현재 인터페이스에 대해 업데이트되었습니다. |
+| 2026년 11월 | [!DNL Journey Optimizer] | [주요 기능](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/key-capabilities){target="_blank"} | 비디오 | 고객 데이터 및 대상부터 여정, 채널, 콘텐츠, 의사 결정 및 충성도에 이르기까지 [!DNL Journey Optimizer]의 주요 기능 및 AI가 사용자의 작업을 지원할 수 있는 위치에 대해 알아봅니다. |
 
 #### 새 [!DNL Journey Optimizer] 지원 기술 자료{#kb-ajo}
 
@@ -940,7 +919,6 @@ Journey Optimizer B2B Edition에 대한 학습 리소스를 살펴보십시오.
 
 | 게시일 | 이름 | 유형 | 설명 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026년 10월 | [이메일 Designer 개요](https://experienceleague.adobe.com/ko/docs/marketo-learn/tutorials/email-marketing/email-designer-overview){target="_blank"} | 비디오 | Marketo Engage의 고급 이메일 Designer에 대해 자세히 알아보십시오. |
 | 2026년 9월 | [Sales Qualifier 개요](https://experienceleague.adobe.com/ko/docs/sales-qualifier/using/home){target="_blank"} | 비디오 | 기능 및 기능을 포함하여 Sales Qualifier 제품에 대해 알아봅니다. |
 
 * [Marketo Engage 자습서](https://experienceleague.adobe.com/ko/docs/marketo-learn/tutorials/overview){target="_blank"} — 자습서 라이브러리를 탐색하여 Marketo Engage을 최대한 활용할 수 있습니다.
@@ -967,7 +945,9 @@ Experience League의 새로운 [!DNL Workfront] 튜토리얼 및 이벤트
 
 | 게시일 | 이름 | 유형 | 설명 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026년 10월 | [라우터 연습](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/fusion/universal-connectors-and-routing/routers-walkthrough.html?lang=ko){target="_blank"} | 비디오 | Adobe Workfront Fusion의 라우터를 살펴봅니다. |
+| 2026년 12월 | [프로젝트 간 전임 작업으로 종속성 설정](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-cross-project-predecessors.html?lang=ko){target="_blank"} | 비디오 | 간트 차트, 포트폴리오 보기, 작업 보기 및 보고서를 사용하여 [!DNL Workfront]에서 프로젝트 간 전임 작업을 만들고 추적하여 종속성을 따르는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [기준선, 스냅숏 및 자동화된 보고서를 사용한 기본 프로젝트 추적](https://experienceleague.adobe.com/ko/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/baselines-snapshots-and-automated-reports){target="_blank"} | 비디오 | [!DNL Workfront]에서 이전 작업 데이터를 추적하는 세 가지 방법인 기준선, 스냅샷, 자동 작업 보고서 전자 메일에 대해 알아봅니다. |
+| 2026년 11월 | [기본 기간 형식 및 작업 제한](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-and-manage-duration-types-and-task-constraints.html?lang=ko){target="_blank"} | 비디오 | 기간 유형 및 작업 제한과 이를 프로젝트에서 올바르게 설정하는 방법에 대해 알아봅니다. |
 
 <!--
 #### New [!DNL Workfront] support knowledge base
@@ -994,10 +974,6 @@ New articles and updates to existing articles for [!DNL Workfront].
 
 GenStudio for Performance Marketing의 비디오 튜토리얼
 
-| 게시일 | 이름 | 유형 | 설명 |
-| ----------- | ---------- | ---------- | ---------- |
-| 2026년 7월 | [GenStudio Figma 통합 데모](https://experienceleague.adobe.com/ko/docs/genstudio-for-performance-marketing/user-guide/integrations/figma-plugin#convert-figma-frames-to-photoshop){target="_blank"} | 비디오 | Figma 프레임을 Photoshop으로 변환하는 방법을 포함하여 GenStudio for Performance Marketing에서 Figma 통합 데모를 시청하십시오. |
-
 **GenStudio for Performance Marketing 리소스**
 
 * [GenStudio for Performance Marketing](https://experienceleague.adobe.com/ko/browse/genstudio-for-performance-marketing){target="_blank"} (모든 자체 도움말)
@@ -1016,9 +992,7 @@ GenStudio for Performance Marketing의 비디오 튜토리얼
 
 | 게시일 | 애플리케이션 | 이름 | 유형 | 설명 |
 | ----------- | ---------- | ---------- | ---------- | ---------- |
-| 2026년 10월 | Acrobat | [팟캐스트 만들기](https://experienceleague.adobe.com/ko/docs/document-cloud-learn/acrobat-learning/get-started/ai/podcast){target="_blank"} | 비디오 | Acrobat Studio의 문서에서 AI 생성 팟캐스트를 만든 다음 콘텐츠가 변경될 때 사용자 정의하고 업데이트하는 방법을 알아봅니다. |
-| 2026년 10월 | Acrobat 분석기 | [구성: 하도급 계약에서 마진 위험 찾기](https://experienceleague.adobe.com/ko/docs/document-cloud-learn/acrobat-learning/analyzer/use-cases/identify-margin-erosion){target="_blank"} | 비디오 | 건설 및 프로젝트 팀이 Acrobat Studio의 Analyzer 를 사용하여 마진에 영향을 미치기 전에 누락된 변경 주문, 오래된 RFI 및 하청 보호의 차이를 찾는 방법에 대해 알아봅니다. |
-| 2026년 10월 | Acrobat 분석기 | [정보 보안 감사: 공급업체 위험 확인](https://experienceleague.adobe.com/ko/docs/document-cloud-learn/acrobat-learning/analyzer/use-cases/vendor-risk){target="_blank"} | 비디오 | Acrobat Studio의 Analyzer가 어떻게 공급업체 계약의 정보 보안 위험을 사전에 식별하는지에 대해 알아봅니다. |
+| 2026년 11월 | Acrobat Sign | [보내기 전에 문서 및 템플릿 편집](https://experienceleague.adobe.com/ko/docs/document-cloud-learn/sign-learning-hub/getting-started/getting-started-sending/edit){target="_blank"} | 비디오 | Acrobat Sign 내에서 문서 콘텐츠를 업데이트하고, 이미지를 바꾸고, 템플릿을 직접 수정하는 방법을 알아봅니다. |
 
 [!DNL Document Cloud] 튜토리얼을 찾아보려면 다음을 참조하십시오.
 
@@ -1035,14 +1009,11 @@ Adobe의 노드 기반 크리에이티브 자동화 도구인 [!DNL Firefly Grap
 
 | 게시일 | 이름 | 유형 | 설명 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026년 10월 | [컷의 간격 채우기: 너무 빨리 끝나는 B롤, 오디오 및 클립](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/fill-gaps){target="_blank"} | 비디오 | Premiere에서 [생성 확장]을 사용하여 이미 가지고 있는 클립에서 추가 푸티지를 생성하여 필요한 위치에서 잘라낼 수 있는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [매끄러운 벡터 패턴(분), 시간 아님](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/seamless-vector){target="_blank"} | 비디오 | Illustrator에서 패턴 생성, 나만의 로고 아이콘 추가, 반복 크기 조정 및 생성 재색상을 사용하여 세 가지 색상 방식을 구축하여 매끄러운 브랜드 패턴을 구축하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [플랫 벡터 아트를 다시 그리지 않고 임의의 각도로 회전합니다](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/turn-flat-vector-art){target="_blank"} | 비디오 | 텍스트에 패턴을 사용하여 옵션을 탐색하고, 반복에 고유한 브랜드 아트워크를 추가하고, 다양한 애플리케이션에 맞게 패턴의 크기를 조정하고, 하나의 편집 가능한 디자인에서 세 가지 색상 방식을 빌드하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [더 빨리 대략적인 위치로 이동](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/rough-cut){target="_blank"} | 비디오 | 모든 클립을 스크러빙하지 않고 텍스트 기반 편집 및 Media Intelligence을 사용하여 Premiere에서 인터뷰와 B-롤로 인한 전체적인 상황을 파악하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [촬영에서 일관된 색상을 위한 사전 설정 작성](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/build-presets){target="_blank"} | 비디오 | Lightroom에서 색상 사전 설정을 작성한 다음 Firefly에서 일괄 작업을 사용하여 이미지 배치에 해당 색상 등급을 적용하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [점심 전에 한 번의 간단한 지침에서 &lbrace;20개 지침](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/one-brief){target="_blank"} | 비디오 | Firefly Boards를 사용하여 크리에이티브 개요를 시각적 방향의 공유 보드로 전환한 다음, 보호할 가치 있는 2~3가지 항목으로 편집하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [간단한 비디오부터 스토리보드까지: 제작하기 전에 비디오 방향을 살펴보세요](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/brief-to-storyboard){target="_blank"} | 비디오 | Firefly 보드에서 간단한 몇 가지 참조를 스토리보드 프레임으로 변환하고 짧은 동작 테스트를 생성하며 두 방향을 나란히 비교하는 방법을 알아봅니다. |
-| 2026년 10월 | [더 빠르게 재터치하고 원본 픽셀을 유지하세요](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/retouch-faster){target="_blank"} | 비디오 | 원본 픽셀은 그대로 유지하면서 Harmonize를 사용하여 Photoshop에서 제품 사진에 자연 그림자를 추가하는 방법을 알아봅니다. |
+| 2026년 11월 | [벡터 아트를 InDesign 레이아웃으로 이동하고 핸드오프를 위해 패키징합니다](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/vector-to-layout){target="_blank"} | 비디오 | InDesign의 AI Assistant에서 도련, 넘치는 텍스트 및 누락된 글꼴 또는 링크에 대한 인쇄 레이아웃을 확인한 다음, Preflight에서 확인하고 핸드오프를 위해 모든 것을 패키징하는 방법을 알아봅니다. |
+| 2026년 11월 | [생성 도구를 사용하여 이미지를 정리하고 조정](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/adapt){target="_blank"} | 비디오 | 생성 확장, 생성 채우기 및 레이어 마스크를 사용하여 Photoshop에서 장면을 확장하고 배경을 조정하고 편집 내용을 원본 이미지와 혼합하는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [대화 상자, 분위기 및 소음 분리](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/pull-noise){target="_blank"} | 비디오 | Premiere Essential Sound 패널의 AI 강화 도구로 바람 부는 인터뷰 오디오를 살려내고 음성을 앞으로 당기고 배경 소음을 줄이는 방법에 대해 알아봅니다. |
+| 2026년 11월 | [스케치에서 정리, 편집 가능한 벡터](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/sketch-to-clean){target="_blank"} | 비디오 | Illustrator에서 &#39;벡터 개념&#39;을 사용하여 황삭 스케치를 편집 가능한 벡터 아트워크로 변환한 다음 &#39;생성 리컬러&#39;로 색상 옵션을 미세 조정하고 탐색하는 방법을 알아봅니다. |
+| 2026년 11월 | [여러 샷에서 색상을 일치시키므로 색상 휠이 필요하지 않습니다.](https://experienceleague.adobe.com/ko/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/match-color){target="_blank"} | 비디오 | Premiere에서 [색상] 모드를 사용하여 한 샷의 균형을 맞추고, 등급을 유사한 클립에 복사하고, 특정 색상을 미세 조정하여 다른 조명이 있는 샷을 동일한 편집에 속하는 것처럼 보이게 하는 방법에 대해 알아봅니다. |
 
 ### [!DNL Adobe Brand Concierge]개의 비디오 및 지원 문서 {#tutorials-brand-concierge}
 
@@ -1054,16 +1025,9 @@ Adobe의 노드 기반 크리에이티브 자동화 도구인 [!DNL Firefly Grap
 
 | 게시일 | 이름 | 유형 | 설명 |
 | ----------- | ---------- | ---------- | ---------- |
+| 2026년 11월 | [실시간 채팅 및 모임 예약 구성](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/live-chat-and-meeting-booking/configure-live-chat-and-meeting-booking){target="_blank"} | 비디오 | 라우팅 유형 및 판매 스킬에 대한 전달 등 [!DNL Brand Concierge]에서 실시간 채팅 및 모임 예약을 통해 판매 핸드오프를 구성하는 방법을 알아봅니다. |
 | 2026년 11월 | [Marketo에서 Brand Concierge 활동 사용](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/live-chat-and-meeting-booking/use-brand-concierge-activities-in-marketo){target="_blank"} | 튜토리얼 | Brand Concierge에서 리드 세부 정보 및 참여 활동을 Marketo에 보내는 방법과 스마트 캠페인에서 사용하는 방법을 알아봅니다. |
 | 2026년 11월 | [실시간 채팅 및 모임에 대한 가용성 및 라우팅 구성](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/live-chat-and-meeting-booking/configure-availability-and-routing-for-live-chat-and-meetings){target="_blank"} | 튜토리얼 | 담당자가 가용성을 설정하는 방법과 관리자가 Brand Concierge 라이브 채팅 및 모임 예약에 대한 라우팅 규칙을 만드는 방법을 알아봅니다. |
-| 2026년 10월 | [라이브 채팅 및 모임 예약: 완벽한 경험](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/live-chat-and-meeting-booking/live-chat-and-meeting-booking-end-to-end-experience){target="_blank"} | 튜토리얼 | Brand Concierge이 라이브 채팅 또는 모임 예약을 통해 웹 사이트 방문자를 담당자와 연결하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [쿼리 서비스 및 터미널을 사용하여 대화 내보내기](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/getting-started/exporting-conversations-using-query-service-and-terminal){target="_blank"} | 튜토리얼 | Experience Platform 쿼리 서비스 및 터미널을 사용하여 Brand Concierge 대화를 저장하고 내보내는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [Adobe CX Enterprise Coworker을 사용하여 대화 내보내기](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/getting-started/exporting-conversations-using-adobe-cx-enterprise-coworker){target="_blank"} | 튜토리얼 | Experience Platform 쿼리 서비스 및 동료를 사용하여 Brand Concierge 대화를 저장하고 내보내는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [다국어 기능](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/getting-started/multilingual-capabilities){target="_blank"} | 튜토리얼 | Brand Concierge을 통해 컨시어지 인스턴스별로 응답 언어를 선택하여 지식 소스가 다른 언어로 되어 있더라도 대화는 현지화하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [품질 측정 및 보호 기능 설정](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/go-live-guide/measuring-quality-and-setting-guardrails){target="_blank"} | 튜토리얼 | 출시 전에 Brand Concierge 품질을 측정하고 검증하기 위해 샘플 질문 및 이상적인 답변의 골든 세트를 작성하고 중요한 주제에 대한 가드레일을 정의하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [Marketo과 통합](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/getting-started/integration-with-marketo){target="_blank"} | 튜토리얼 | Brand Concierge이 Marketo Engage과 통합되어 컨시어지 대화를 통해 캡처된 리드는 스마트 캠페인에서 사용할 수 있는 기본 활동으로 자동으로 Marketo에 유입되는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [기술 설정 및 옵션 기능](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/go-live-guide/technical-setup-and-optional-features){target="_blank"} | 튜토리얼 | Brand Concierge(태그 관리, 페이지 타깃팅, AEP 샌드박스 및 데이터스트림)를 배포하는 데 필요한 기술 설정과 모임 예약, 라이브 채팅 및 Marketo 통합과 같은 선택적 기능에 대해 알아봅니다. |
-| 2026년 10월 | [실행 전 확인 목록 및 롤아웃 계획](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/go-live-guide/your-pre-go-live-checklist-and-rollout-plan){target="_blank"} | 튜토리얼 | Brand Concierge의 사전 실행 체크리스트를 살펴보고 내부 테스트에서 전체 트래픽에 이르기까지 점진적으로 롤아웃하는 방법을 학습하면서 품질을 모니터링합니다. |
 
 ### [!DNL Adobe Brand Visibility]&#x200B;(이전 [!DNL Adobe LLM Optimizer]) 비디오 및 지원 문서 {#tutorials-llm-optimizer}
 
@@ -1075,32 +1039,7 @@ Adobe의 노드 기반 크리에이티브 자동화 도구인 [!DNL Firefly Grap
 
 | 게시일 | 이름 | 유형 | 설명 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026년 10월 | [Google 기본 설정 원본이란 무엇입니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/news-and-insights/what-are-google-preferred-sources){target="_blank"} | 비디오 | Google의 기본 소스 기능이 수행하는 기능과 빠르게 성장하는 이유, 두 줄의 HTML을 사용하여 기본 소스를 추가하는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [WebMCP란?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/news-and-insights/what-is-webmcp){target="_blank"} | 비디오 | WebMCP를 통해 AI 에이전트가 직접 호출할 수 있는 도구를 웹 페이지에 노출하는 방법, MCP와 어떻게 다른지, 어디서부터 시작해야 하는지 알아봅니다. |
-| 2026년 10월 | [영향 측정 엔진이 어떻게 작동합니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work){target="_blank"} | 비디오 | Adobe Brand Visibility의 영향 측정 엔진은 최적화 전후의 AI 가시성을 측정하고 전후의 보고서를 자동으로 작성합니다. |
-| 2026년 10월 | [전체 웹 사이트를 최적화해야 합니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/technical/do-you-have-to-optimize-your-entire-website){target="_blank"} | 비디오 | Adobe Brand Visibility을 통해 최적화할 페이지를 선택하고, 변경되지 않은 나머지 페이지를 프록시하고, 언제든지 롤백할 수 있는 방법에 대해 알아봅니다. |
-| 2026년 10월 | [2026년 5월에 ChatGPT에서 참조 트래픽 증가](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/measurement/referral-traffic-increase-from-chatgpt-in-may-2026){target="_blank"} | 비디오 | ChatGPT가 이제 브랜드 언급을 전환하여 약 60%의 참조 트래픽 증가를 유도하고 브랜드 채널에서 트래픽 채널로 다시 전환하는 방법을 확인하십시오. |
-| 2026년 10월 | [AI 도우미가 외부 소스를 사용할 시기와 인용하는 대상을 어떻게 결정합니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/foundations/how-do-ai-assistants-decide-when-to-use-outside-sources-and-what-are-citations){target="_blank"} | 비디오 | AI 도우미가 교육 데이터에서 답변하는 방법과 라이브 소스를 검색하는 방법, 그리고 환각되는 이유를 포함하여 실제로 어떤 인용을 선택하는지 확인하십시오. |
-| 2026년 10월 | [신뢰할 수 있는 반복 가능한 GEO 인사이트를 제공하는 프롬프트를 작성하는 방법](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/foundations/how-do-you-write-prompts-that-give-you-reliable-repeatable-geo-insights){target="_blank"} | 비디오 | GEO 프롬프트를 사실적이고, 구체적이며, 반복 가능한 테스트 사례와 같이 처리하고 버전을 지정하여 안정적이고 안정적인 AI 가시성 통찰력을 얻는 방법을 알아봅니다. |
-| 2026년 10월 | [GEO에서 아직 제대로 측정할 수 없는 사항 및 시간이 지남에 따라 측정이 어떻게 개선되는지](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/measurement/what-we-cant-measure-well-yet-in-geo-and-how-measurement-will-improve-over-time){target="_blank"} | 비디오 | AI는 비결정적이고 지역 및 개인화에 따라 다르기 때문에 지역 측정이 어렵습니다. 오늘 측정하기 어려운 것이 무엇이며 어떻게 향상되고 있는지 확인하십시오. |
-| 2026년 10월 | [LLMs 웹 사이트를 올바르게 해석하는 데 도움이 되는 기술 기본 사항은 무엇입니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/technical/what-technical-basics-help-llms-crawl-and-interpret-your-website-correctly){target="_blank"} | 비디오 | robots.txt에서 CDN 보트 규칙에 이르기까지 클라이언트 사이트를 크롤링하고 렌더링하여 컨텐츠가 계속 표시되고 활성화될 수 있도록 하는 기술 기본 사항에 대해 알아봅니다. |
-| 2026년 10월 | [에이전트 트래픽이란 무엇이며 최적화 결정을 알리는 방법은 무엇입니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/measurement/what-is-agentic-traffic-and-how-can-it-inform-optimization-decisions){target="_blank"} | 비디오 | 에이전트 트래픽은 AI가 사이트와 상호 작용하는 것입니다. 히트 수, 성공률 및 콘텐츠 가시성을 모니터링하는 것이 최적화 결정을 유도하는 방법을 알아봅니다. |
-| 2026년 10월 | [AI 친화적인 페이지 요약을 추가하는 중입니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/technical/is-adding-ai-friendly-page-summaries-cloaking){target="_blank"} | 비디오 | Edge에서 최적화하면 페이지에 이미 존재하는 콘텐츠가 다시 구성되므로 에이전트에 대한 AI 친화적 요약 추가가 중단되지 않는 이유에 대해 알아보십시오. |
-| 2026년 10월 | [LLM 작동 방식: 마케터 안내서](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/foundations/how-llms-work-a-marketers-guide){target="_blank"} | 비디오 | 대규모 언어 모델이 RAG를 통해 소스를 예측, 학습 및 검색하는 방법과 인용이 GEO에 대한 새로운 가시성인 이유를 이해합니다. |
-| 2026년 10월 | [AI 답변에서 언급되는 것과 인용되는 것의 차이점은 무엇입니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/foundations/what-is-the-difference-between-being-mentioned-and-being-cited-in-an-ai-answer){target="_blank"} | 비디오 | 언급은 텍스트에서 브랜드를 지명하며 인용은 페이지를 소스로 연결합니다. 인용이 검색에서 발생하고 더 강력한 가시성 신호인 이유를 알아봅니다. |
-| 2026년 10월 | [AI 답변에 감정이 중요한 이유는 무엇이며 감정 분석이 놓칠 수 있는 것은 무엇입니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/brand-presence/why-does-sentiment-matter-in-ai-answers-and-what-can-sentiment-analysis-miss){target="_blank"} | 비디오 | 감정은 AI 답변이 브랜드를 어떻게 묘사하는지를 결정하지만 분석은 비꼬는 말과 업계 용어를 잘못 읽을 수 있습니다. 컨텍스트를 추적할 때 컨텍스트가 중요한 이유를 알아봅니다. |
-| 2026년 10월 | [AI 브랜드 응답의 지역 차이를 모니터링하는 방법](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/brand-presence/how-to-monitor-regional-differences-in-ai-brand-responses){target="_blank"} | 비디오 | AI 답변은 지역에 따라 다릅니다. 프롬프트에 위치를 쓰는 것 자체가 브랜드 모니터링이 고객에게 실제로 표시되는 것을 미러링하는 이유를 확인하십시오. |
-| 2026년 10월 | [Bing Webmaster Tools AI 성능 보고서](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/measurement/bing-webmaster-tools-ai-performance-report){target="_blank"} | 비디오 | Microsoft의 Bing Webmaster Tools AI 성과 보고서를 살펴보십시오. AI 답변의 인용구를 추적하는 방법과 지역 가시성에 어떤 의미가 있는지 살펴보십시오. |
-| 2026년 10월 | [LLMs.txt: 관련성이 있습니까? (2026년 6월)](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/technical/llmstxt-is-it-relevant-june-2026){target="_blank"} | 비디오 | 거의 5,000개에 달하는 AEM 사이트에 대한 감사 결과 LLMs.txt 채택은 매우 작고 인용도 무시할 수 있지만, 구글봇은 이제 이를 읽으므로, 하나를 만들면 저렴한 보험이 됩니다. |
-| 2026년 10월 | [AI 도우미가 브랜드나 주제에 대해 말하는 것을 정기적으로 모니터링해야 하는 이유는 무엇입니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/brand-presence/why-should-you-regularly-monitor-what-ai-assistants-say-about-your-brand-or-topic){target="_blank"} | 비디오 | AI 답변은 모델과 웹 업데이트에 따라 빠르게 변합니다. 정기적인 모니터링은 브랜드 내러티브에 대한 품질 보증이며, 오류를 포착하고 인용을 조기에 손실합니다. |
-| 2026년 10월 | [언어 모델이 응답에 포함할 인용 부호를 어떻게 결정합니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/foundations/how-do-large-language-models-llms-decide-which-citations-to-include-in-their-responses){target="_blank"} | 비디오 | LLM은 많은 하위 쿼리에 대한 프롬프트를 표시하며 모든 하위 쿼리에 걸쳐 순위가 높은 소스를 인용하므로 심층적인 주제 범위 및 SEO는 여전히 어떤 브랜드가 인용되는지를 유도합니다. |
-| 2026년 10월 | [AI 도우미가 제품이나 서비스에 대해 말하는 것을 개선하기 위해 무엇을 할 수 있습니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/brand-presence/what-can-you-do-to-improve-what-ai-assistants-say-about-your-products-or-services){target="_blank"} | 비디오 | 사이트를 가장 명확하고 일관된 소스로 만들고 AI가 브랜드에 대해 인용하는 서드파티 소스를 정렬하여 AI가 귀하에 대해 말하는 내용을 개선합니다. |
-| 2026년 10월 | [프롬프트를 성향에 매핑하는 이유는 무엇이며 프롬프트를 다른 대상에 맞추려면 어떻게 해야 합니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/foundations/why-map-prompts-to-personas-and-how-do-you-tailor-prompts-to-different-audiences){target="_blank"} | 비디오 | 프롬프트를 실제 성향에 매핑하면 전체 대상자의 가시성을 평균화하면 AI 답변에서 실제 상태가 숨겨지므로 컨텐츠가 성공하거나 실패한 위치를 보여 줍니다. |
-| 2026년 10월 | [낮은 에이전트 트래픽 도메인에 대한 브랜드 권한 증가](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/brand-presence/increasing-brand-authority-for-low-agentic-traffic-domains){target="_blank"} | 비디오 | 검색 순위 및 AI 인용을 유도하는 링크, 언급 및 평판을 구축한 다음 낮은 AI 트래픽에서도 Adobe Brand Visibility으로 측정합니다. |
-| 2026년 10월 | [Edge에서 최적화하는 것은 무엇입니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge){target="_blank"} | 비디오 | Optimize at the Edge은 CDN에 있고 사전 렌더링된 HTML을 AI 봇에 제공하므로 사용자에게 영향을 주지 않고 클라이언트측 JavaScript 뒤에 숨겨진 콘텐츠를 볼 수 있습니다. |
-| 2026년 10월 | [가시성 점수는 무엇이며 AI 가시성을 측정하는 데 어떤 지표를 사용해야 합니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/measurement/what-is-visibility-score-and-what-metrics-should-you-use-to-measure-ai-visibility){target="_blank"} | 비디오 | 가시성 점수 집계 언급, 인용, 위치 및 감정. AI 가시성을 실행 가능하게 만들기 위해 측정하는 항목과 쌍을 이루는 지표에 대해 알아봅니다. |
-| 2026년 10월 | [AI 봇에 대한 콘텐츠를 미리 렌더링하고 있습니까?](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/technical/is-pre-rendering-content-for-ai-bots-cloaking){target="_blank"} | 비디오 | 사전 렌더링이 닫히지 않습니다. 단순히 AI 에이전트가 사람이 보는 것과 동일한 콘텐츠를 볼 수 있도록 함으로써, JavaScript 렌더링에 대한 Google의 지침을 일치시킵니다. |
-| 2026년 10월 | [이제 Google이 AI 개요로 브랜드 이름에 응답합니다](https://experienceleague.adobe.com/ko/docs/brand-visibility-learn/tutorials/news-and-insights/google-now-answers-your-brand-name-with-an-ai-overview){target="_blank"} | 비디오 | 이제 Google에 대부분의 브랜드 이름 검색에 대한 AI 개요가 표시됩니다. 인용에서 검색 콘솔 노출 횟수에 이르기까지 브랜드에 대한 변경 사항 및 시청 방법에 대해 알아봅니다. |
+| 2026년 11월 | [Adobe Brand Visibility의 새로운 기능](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/essentials/whats-new){target="_blank"} | 비디오 | LLM Optimizer이 [!DNL Brand Visibility]&#x200B;(으)로 발전함에 따라 새로운 기능: 새로운 AI 가시성 통찰력, 보다 스마트한 프롬프트 전략 및 보다 명확한 브랜드 지표 등을 확인하십시오. |
 
 ### 고객 데이터 관리 - Voices {#tutorials-voices}
 
