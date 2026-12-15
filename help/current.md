@@ -6,16 +6,16 @@ last-update: December 2026
 last-substantial-update: 2026-13-2026
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: a1ef486f50b814ad09b2c76165c29b67db1857b0
+source-git-commit: f97d5a0af76b585a9430cdd9c3edda684072258b
 workflow-type: tm+mt
-source-wordcount: '40209'
+source-wordcount: '40224'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise] 중앙 릴리스 정보 — 2026년 12월 {#top}
 
 이 페이지는 최신 버전을 찾는 데 도움이 됩니다.
 
-* [릴리스 정보](#application-release-notes) - 모든 [!DNL CX Enterprise] 응용 프로그램의 전체 내용(**2026년 12월 12일** 업데이트됨)
+* [릴리스 정보](#application-release-notes) - 모든 [!DNL CX Enterprise] 응용 프로그램의 전체 내용(**2026년 12월 14일 업데이트됨**)
 * 응용 프로그램별 [최신 비디오 및 지원 문서](#articles)
 
 이벤트를 찾아 등록하려면 [Experience League 이벤트](https://experienceleague.adobe.com/ko/events)를 방문하세요.
@@ -30,12 +30,12 @@ ht-degree: 10%
 
 **중요:** 이 테이블은 릴리스 정보의 완전한 원본이 아닙니다. 일부 애플리케이션은 매주 릴리스됩니다. 각 애플리케이션의 릴리스 정보 페이지에서 전체 릴리스 정보를 자주 확인하십시오.
 
-마지막 업데이트: **2026년 12월 12일**
+마지막 업데이트: **2026년 12월 14일**
 
 | 릴리스 일자 | 애플리케이션 | 릴리스 정보 URL | 새로운 기능 |
 | ------------- | ------------- | ------------- | ------------- |
 | 2026년 12월 10일 | **[!DNL CX Enterprise Coworker]** | [[!DNL CX Enterprise Coworker] 릴리스 정보](https://experienceleague.adobe.com/ko/docs/coworker/content/more-resources/release-notes){target="_blank"} | <ul><li>**[크레딧 관리](https://experienceleague.adobe.com/ko/docs/coworker/content/administration/manage-credits):** 관리자는 약정된 크레딧, 사용 가능한 크레딧 및 소비된 크레딧을 보고, 조직 및 개별 사용을 모니터링하고, 월별 크레딧 제한(12월 10일)을 설정할 수 있습니다.</li><li>**글로벌 준비:** 지원되는 언어로 Coworker를 사용하고 대상 시장을 위한 텍스트 및 서식 있는 텍스트를 현지화합니다(12월 7일).</li><li>**[!DNL Coworker Chat]:** 기능 개선 사항 및 수정 사항, [!DNL Experience Platform] 릴리스 정보에 나열됨</li></li></ul> |
-| 2026년 12월 11일 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] 릴리스 정보](https://experienceleague.adobe.com/ko/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [실행 가능한 우선 순위](https://experienceleague.adobe.com/ko/docs/target/using/activities/actionable-priorities): 계정 의사 결정 중앙 집중화, 실시간 테스트 작업, 트래픽이 많은 위치, 사용하지 않는 개인화 기능 및 사용되지 않는 대상(12월 11일)</li><li>**26.12.2:** AI Insights 활동 상태 배너는 적격한 수동 A/B 활동에 대한 테스트, 권장 사항 및 경고 상태를 표시합니다(12월 11일).</li><li>**26.12.2:** 테스트 연결, 실패한 항목 이유, 업로드 기록 및 [!DNL Coworker] 도움말(12월 11일)을 포함하여 Recommendations 피드 업로드 진단을 개선했습니다.</li><li>**26.12.1:** Audiences 라이브러리의 각 대상자와 Offers 라이브러리의 각 코드 오퍼에 대한 [!DNL Coworker] 메뉴에 묻기</li><li>**26.11.1:** 활동 목록의 [!DNL Coworker] 진입점: 각 활동의 내 라이브 테스트 검토 단추 및 [!DNL Coworker] 요청 메뉴</li></ul>[튜토리얼 및 지원 문서](#tutorials-target) |
+| 2026년 12월 11일 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] 릴리스 정보](https://experienceleague.adobe.com/ko/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [실행 가능한 우선 순위](https://experienceleague.adobe.com/ko/docs/target/using/activities/actionable-priorities): 계정 의사 결정 중앙 집중화, 실시간 테스트 작업, 트래픽이 많은 위치, 사용하지 않는 개인화 기능 및 사용되지 않는 대상(12월 11일)</li><li>**26.12.2:** AI Insights 활동 상태 배너는 적격한 수동 A/B 활동에 대한 테스트, 권장 사항 및 경고 상태를 표시합니다(12월 11일).</li><li>**26.12.2:** 테스트 연결, 실패한 항목 이유, 업로드 기록 및 [!DNL Coworker] 도움말(12월 11일)을 포함하여 Recommendations 피드 업로드 진단을 개선했습니다.</li><li>**26.12.2:** 자동화된 세그먼트 보고서의 측면 패널에서 중복되는 고정 세그먼트 세부 정보(12월 11일)</li><li>**26.12.1:** Audiences 라이브러리의 각 대상자와 Offers 라이브러리의 각 코드 오퍼에 대한 [!DNL Coworker] 메뉴에 묻기</li><li>**26.11.1:** 활동 목록의 [!DNL Coworker] 진입점: 각 활동의 내 라이브 테스트 검토 단추 및 [!DNL Coworker] 요청 메뉴</li></ul>[튜토리얼 및 지원 문서](#tutorials-target) |
 | 2026년 12월 8일 | **[!DNL Adobe Commerce]as a Cloud Service** | [Adobe Commerce as a Cloud Service 릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes){target="_blank"} | <ul><li>**12월 릴리스 #2:** PDF 파일을 사용자 지정 전자 메일에 첨부하고, 선택한 주문 항목을 취소하고, 웹후크에서 저장되지 않은 장바구니 항목을 식별하고, 배송 속도를 사용할 수 없게 표시하고, 처리 중지 요금을 온라인으로 환불하고, 관리자 주문 생성을 위해 비교 제품을 검색하고, 쿠폰 만료 날짜를 설정하고, 주문 편집 체인 합계 보기(12월 8일; 샌드박스, 12월 8일 프로덕션)</li><li>**사용자 지정 전자 메일 복사본:** `POST /V1/custom-email/send`에서 선택적 `ccEmails` 및 `bccEmails` 배열을 허용합니다(12월 2일).</li><li>**인벤토리 원본 지정:** 장바구니 항목에 지정된 원본을 읽고 설정할 REST 끝점과 원본 및 재고 가용성 끝점(12월 2일)</li><li>**장바구니 항목 가격 및 할인:** `reset_custom_price` 사용자 지정 가격을 제거합니다. `apply_discounts` `false`(으)로 설정하면 장바구니 가격 규칙(12월 2일)에서 항목을 제외합니다.</li><li>고객 위시리스트 엔드포인트, `collect_taxes` 웹후크로 전송된 사용자 지정 수수료, 관리자의 재설계, 검색 가능한 이벤트 및 웹후크 목록(12월 2일)</li><li>GraphQL을 통해 제품 리뷰(기본적으로 비활성화됨)를 읽고 만들 수 있습니다. 대변 메모 필터링, 주문 및 반품(RMA)에 대한 사용자 지정 속성(11월 18일)</li></ul>[튜토리얼 및 지원 문서](#tutorials-commerce) |
 | 2026년 12월 7일 | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion 릴리스 활동](https://experienceleague.adobe.com/ko/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>**인사이트 페이지:** 웹후크 큐 및 데이터 저장소 저장소 위젯(12월 7일 주)</li><li>**Insights 페이지:** 커넥터의 작업 및 팀 위젯의 작업(11월 30일)</li><li>**레코드 보기 모듈:** 업데이트된 레코드만 및 새 레코드 및 업데이트된 레코드 옵션, 데이터 구조 UI V3, Power BI용 Application API 연결(11월 30일)</li><li>사용자 지정 가능한 팀 역할, [!DNL Workfront Fusion] 커넥터의 새로운 Watch 레코드 모듈, Adobe Firefly Creative Production MCP 커넥터(11월 23일)</li><li>조직에 대한 MCP 환경 설정, [!DNL CX Enterprise Coworker] 모듈에 모든 도구 동작 확인 옵션과 Workfront 인스턴스 필드(11월 23일)가 제공됩니다.</li></ul>[튜토리얼 및 지원 문서](#tutorials-workfront) |
 | 2026년 12월 4일 | 팀용 **[!DNL CX Enterprise Coworker]** | [Team용 동료 릴리스 정보](https://experienceleague.adobe.com/ko/docs/coworker/content/coworker-for-teams/release-notes){target="_blank"} | <ul><li>**하위 도메인 설정:** 더 명확한 하위 도메인 상태 및 지침, 다시 볼 수 있는 DNS 레코드, 확인된 하위 도메인에서 보낸 사람 선택, 정렬 가능한 하위 도메인 및 보낸 사람 테이블, 지역화된 하위 도메인 제한 및 중복 설정 오류</li><li>**관리:** 평가판 관리 열 크기 조정, 일관된 전자 메일 편집 및 관리 레이블, 사용자 지정 지침에 대한 Enter 키 제출, 첫 번째 숨겨진 연락처를 추가한 후 키보드 포커스 복원</li><li>**전자 메일 편집:** 제안 사항은 패널의 크기가 조정되고, 전자 메일 섹션이 원활하게 스크롤되고, 응답 설명이 더 명확해지고, 이탈리아어 템플릿 제목이 수정될 때 액세스할 수 있습니다</li><li>**브랜드 관리:** 로고를 바꿀 때 로고 사용 지침을 유지하고, 실행 가능한 교체 및 로고 오류를 표시하고, 연결할 수 없는 브랜드 웹 사이트에 대한 지침을 제공합니다.</li><li>**채팅 및 스킬:** 메시지를 추가하지 않고 첨부 파일을 보냅니다. 초안 손실 없이 스킬 저장 오류가 계속 표시됩니다</li></ul> |
