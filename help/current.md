@@ -3,19 +3,19 @@ title: 중앙 릴리스 정보
 description: Experience Cloud 애플리케이션 릴리스 정보에 대한 링크를 찾습니다. Experience League에서 새 자습서 비디오를 보고, 지원 문서를 읽고, 자가 진단 리소스를 찾습니다.
 doc-type: release notes
 last-update: December 2026
-last-substantial-update: 2026-12-16
+last-substantial-update: 2026-12-17
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 8c7d3bfff3cf0f0996ddf41f7727fb75bc3b5526
+source-git-commit: e1600088a9e2e8b092207dc180c7aa4e0b827597
 workflow-type: tm+mt
-source-wordcount: '39939'
+source-wordcount: '39990'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise] 중앙 릴리스 정보 — 2026년 12월 {#top}
 
 이 페이지는 최신 버전을 찾는 데 도움이 됩니다.
 
-* [릴리스 정보](#application-release-notes) - 모든 [!DNL CX Enterprise] 응용 프로그램의 전체 내용(**2026년 12월 16일 업데이트됨**)
+* [릴리스 정보](#application-release-notes) - 모든 [!DNL CX Enterprise] 응용 프로그램의 전체 내용(**2026년 12월 17일 업데이트됨**)
 * 응용 프로그램별 [최신 비디오 및 지원 문서](#articles)
 
 이벤트를 찾아 등록하려면 [Experience League 이벤트](https://experienceleague.adobe.com/ko/events)를 방문하세요.
@@ -30,10 +30,11 @@ ht-degree: 10%
 
 **중요:** 이 테이블은 릴리스 정보의 완전한 원본이 아닙니다. 일부 애플리케이션은 매주 릴리스됩니다. 각 애플리케이션의 릴리스 정보 페이지에서 전체 릴리스 정보를 자주 확인하십시오.
 
-마지막 업데이트: **2026년 12월 16일**
+마지막 업데이트: **2026년 12월 17일**
 
 | 릴리스 일자 | 애플리케이션 | 릴리스 정보 URL | 새로운 기능 |
 | ------------- | ------------- | ------------- | ------------- |
+| 2026년 12월 15일 | **[!DNL Adobe Analytics]** | [[!DNL Analytics] 릴리스 정보](https://experienceleague.adobe.com/ko/docs/analytics/release-notes/latest){target="_blank"} | <ul><li>데이터 피드의 **DMA 데이터:** 2027년 3월 31일부터 `geo_dma` 및 `m_geo_dma`은(는) 데이터 피드 파일에 남아 있지만 Nielsen 라이선스 계약을 보유한 조직에 대해서만 채워집니다. 그렇지 않은 경우에는 빈 문자열이 포함됩니다(12월 15일)</li></ul>[튜토리얼 및 지원 문서](#tutorials-analytics) |
 | 2026년 12월 14일 | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion 릴리스 활동](https://experienceleague.adobe.com/ko/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>값 추출 및 문서 처리 상태 확인을 위한 Acrobat Analyzer 커넥터</li><li>Veeva Vault용 OAuth 2.0 인증 코드 연결</li><li>GitHub Copilot 에이전트 커넥터</li><li>시나리오 Designer 설정, 개인 레이아웃, 즐겨찾기 및 캔버스 노트</li></ul>[튜토리얼 및 지원 문서](#tutorials-workfront) |
 | 2026년 12월 11일 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] 릴리스 정보](https://experienceleague.adobe.com/ko/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [실행 가능한 우선 순위](https://experienceleague.adobe.com/ko/docs/target/using/activities/actionable-priorities): 계정 의사 결정 중앙 집중화, 실시간 테스트 작업, 트래픽이 많은 위치, 사용하지 않는 개인화 기능 및 사용되지 않는 대상(12월 11일)</li><li>**26.12.2:** AI Insights 활동 상태 배너는 적격한 수동 A/B 활동에 대한 테스트, 권장 사항 및 경고 상태를 표시합니다(12월 11일).</li><li>**26.12.2:** 테스트 연결, 실패한 항목 이유, 업로드 기록 및 [!DNL Coworker] 도움말(12월 11일)을 포함하여 Recommendations 피드 업로드 진단을 개선했습니다.</li><li>**26.12.2:** 자동화된 세그먼트 보고서의 측면 패널에서 중복되는 고정 세그먼트 세부 정보(12월 11일)</li><li>**26.12.1:** Audiences 라이브러리의 각 대상자와 Offers 라이브러리의 각 코드 오퍼에 대한 [!DNL Coworker] 메뉴에 묻기</li><li>**26.11.1:** 활동 목록의 [!DNL Coworker] 진입점: 각 활동의 내 라이브 테스트 검토 단추 및 [!DNL Coworker] 요청 메뉴</li></ul>[튜토리얼 및 지원 문서](#tutorials-target) |
 | 2026년 12월 10일 | **[!DNL Adobe Experience Manager]as a Cloud Service** | [최신 Adobe Experience Manager as a Cloud Service 릴리스 정보](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"} | <ul><li>**2026.12.0:** AEM Content Advisor 브라우저 확장 기능은 지원되는 작성 애플리케이션에서 에셋 및 Dynamic Media 렌디션을 삽입하는 데 일반적으로 사용할 수 있습니다</li><li>**2026.12.0:** [!DNL CX Enterprise Coworker]에서 게시 및 복제 실패를 조사하고 수정 작업을 추천할 수 있습니다.</li><li>**Assets:** 선택한 북미 고객은 AI 기반 Digital Rights Management을 사용할 수 없습니다. Beta Coworker 스킬을 통해 배경 제거 기능을 사용할 수 있습니다</li><li>**Forms:** 자연어 대화형 통신 작성. 작성자는 Forms Manager에서 XDP 템플릿과 조각을 만들고 대화형 통신 편집기에서 편집할 수 있습니다.</li><li>**Foundation:** Java 25 지원, 추가 Adobe 관리 CDN IP 주소, APM용 OpenTelemetry, CDN 로그 전달 및 더 이상 사용되지 않는 Java API에 대한 업데이트</li></ul>[튜토리얼 및 지원 문서](#tutorials-aem) |
@@ -879,7 +880,7 @@ Experience League에서 최신 튜토리얼 및 지원 문서를 확인하십시
 
 | 게시일 | 애플리케이션 | 이름 | 유형 | 설명 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| 2026년 12월 | [!DNL Journey Optimizer] | [마케터를 위한 Adobe Journey Optimizer Loyalty 시작](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | 교육 과정 | 보고서 및 충성도 인사이트를 통해 AI 맞춤형 충성도 문제를 구성 및 실행하고, 콘텐츠와 여정을 구축하고, 과제 성과를 측정하는 방법에 대해 알아봅니다. |
+| 2026년 12월 | [!DNL Journey Optimizer] | [마케터를 위한 Adobe Journey Optimizer Loyalty 시작](https://experienceleague.adobe.com/ko/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | 교육 과정 | 보고서 및 충성도 인사이트를 통해 AI 맞춤형 충성도 문제를 구성 및 실행하고, 콘텐츠와 여정을 구축하고, 과제 성과를 측정하는 방법에 대해 알아봅니다. |
 | 2026년 11월 | [!DNL Journey Optimizer] | [콘텐츠 생성을 위한 AI 도우미 개요](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} | 비디오 | 콘텐츠 생성을 위한 AI Assistant가 텍스트 및 이미지 모두에 대한 콘텐츠 변형을 주도적으로 제안하여 마케터를 지원하는 방법에 대해 알아봅니다. |
 | 2026년 11월 | [!DNL Journey Optimizer] | [여정 작성 소개](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} | 비디오 | 여정 캔버스에서 여정을 작성하는 기본적인 방법을 알아봅니다. 현재 인터페이스에 대해 업데이트되었습니다. |
 | 2026년 11월 | [!DNL Journey Optimizer] | [역할 및 사용자 인터페이스](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/roles-and-the-user-interface-feature-video){target="_blank"} | 비디오 | [!DNL Journey Optimizer]을(를) 탐색하고, 네 가지 주요 사용자 역할을 이해하고, 조직, 샌드박스 및 사용 권한이 작업 영역을 형성하는 방법을 포함하여 역할과 관련된 도구 및 설정을 찾는 방법에 대해 알아봅니다. |
